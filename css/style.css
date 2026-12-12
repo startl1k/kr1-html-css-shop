@@ -301,3 +301,10 @@ footer {
   background-color: var(--color-success-bg);
   border-left: var(--space-xs) solid var(--color-success);
 }
+
+html { scroll-behavior: smooth; }
+:target { scroll-margin-top: 24px; outline: 2px dashed var(--color-primary); outline-offset: 6px; }
+.breadcrumbs__list { display: flex; flex-wrap: wrap; gap: var(--space-sm); padding: 0; list-style: none; }
+.breadcrumbs__item + .breadcrumbs__item::before { content: "/"; margin-right: var(--space-sm); color: var(--color-muted); }
+.site-nav__link--active { font-weight: bold; text-decoration: underline; }
+.product-card__image, .hero__image, .product-detail__image { max-width: 100%; height: auto; }
