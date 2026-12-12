@@ -308,3 +308,18 @@ html { scroll-behavior: smooth; }
 .breadcrumbs__item + .breadcrumbs__item::before { content: "/"; margin-right: var(--space-sm); color: var(--color-muted); }
 .site-nav__link--active { font-weight: bold; text-decoration: underline; }
 .product-card__image, .hero__image, .product-detail__image { max-width: 100%; height: auto; }
+
+/* Практика 6: раскладка Flexbox и Grid */
+.site-header__inner { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--space-lg); }
+.site-nav__list { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-md); }
+.products-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-lg); }
+.product-card { display: flex; flex-direction: column; }
+.product-card__actions { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--space-sm); margin-top: auto; }
+.catalog-layout { display: grid; grid-template-columns: 230px minmax(0, 1fr); grid-template-areas: "filters products"; gap: var(--space-lg); align-items: start; }
+.catalog-filters { grid-area: filters; }
+.catalog-products { grid-area: products; min-width: 0; }
+.catalog-products .products-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.filters-form { display: flex; flex-direction: column; gap: var(--space-md); }
+.hero, .product-detail { display: grid; grid-template-columns: 1fr 1fr; align-items: center; gap: var(--space-xl); }
+.advantages { display: flex; gap: var(--space-lg); }
+.advantages__item { flex: 1; }
